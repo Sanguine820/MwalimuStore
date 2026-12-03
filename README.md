@@ -1,6 +1,5 @@
 # 🏫 MwalimuStore — Professional Academic Ecosystem
 
-![Version](https://img.shields.io/badge/Version-18.0.0-0078D4.svg?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Android_8.0+-3DDC84.svg?style=for-the-badge&logo=android)
 ![Architecture](https://img.shields.io/badge/Architecture-ARM64--v8a-FF6F00.svg?style=for-the-badge)
 
@@ -8,13 +7,13 @@
 
 ---
 
-## 📥 Download Direct Signed Release (v18.0.0)
+## 📥 Download Latest APK (Always Up to Date)
 
-Click the button below to download the official direct APK file to your Android phone:
+Click the button below to download the latest direct APK file to your Android phone:
 
-[<img src="https://img.shields.io/badge/📥_Download_MwalimuStore_v18.0.0_APK-35.3_MB-0078D4?style=for-the-badge&logo=android&logoColor=white" height="52">](https://github.com/Sanguine820/MwalimuStore/releases/download/v18.0.0/app-arm64-v8a-release.apk)
+[<img src="https://img.shields.io/badge/📥_Download_Latest_MwalimuStore_APK-35.3_MB-0078D4?style=for-the-badge&logo=android&logoColor=white" height="52">](https://github.com/Sanguine820/MwalimuStore/releases/latest/download/app-arm64-v8a-release.apk)
 
-> **Direct File Link:** `https://github.com/Sanguine820/MwalimuStore/releases/download/v18.0.0/app-arm64-v8a-release.apk`
+> **Permanent Download Link:** `https://github.com/Sanguine820/MwalimuStore/releases/latest/download/app-arm64-v8a-release.apk`
 
 ---
 
@@ -49,7 +48,7 @@ Click the button below to download the official direct APK file to your Android 
 
 ## 📱 How to Install on Your Android Phone
 
-1. Tap the blue **Download MwalimuStore APK** button at the top of this page.
+1. Tap the blue **Download Latest MwalimuStore APK** button at the top of this page.
 2. Open the downloaded `app-arm64-v8a-release.apk` file from your phone's notification bar or Downloads folder.
 3. If Android prompts **"Install from unknown sources"**, tap **Settings** and toggle **Allow from this source** to ON.
 4. If Google Play Protect shows a dialog saying *"Unrecognised app"*, tap **More details** $\rightarrow$ **Install anyway**.
